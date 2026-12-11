@@ -9,4 +9,4 @@ permissions:
 
 jobs:
   changelog:
-    uses: ansible/ansible-content-actions/.github/workflows/changelog.yaml@d630cf4406b50064a9448f66a01df53620b4c6c3 # main
+    uses: ansible/ansible-content-actions/.github/workflows/changelog.yaml@3caae3f93bb6f29521caf40af595f2f98678a3e7 # main
