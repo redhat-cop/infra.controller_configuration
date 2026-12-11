@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   build-import:
-    uses: ansible/ansible-content-actions/.github/workflows/build_import.yaml@d630cf4406b50064a9448f66a01df53620b4c6c3 # main
+    uses: ansible/ansible-content-actions/.github/workflows/build_import.yaml@3caae3f93bb6f29521caf40af595f2f98678a3e7 # main
